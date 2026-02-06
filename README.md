@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Data Insights App (Streamlit + Python Agent + Function Calling)
 
 A chat-based **Data Insights App** that queries a database safely using **tool/function calling**.
@@ -48,3 +49,15 @@ Put real screenshots into ./screenshots and reference them in README:
 ## Safety
 SQL is restricted to SELECT / WITH...SELECT and blocks DDL/DML keywords.
 See: agent/safety.py
+=======
+---
+title: Streamlit
+emoji: 👁
+colorFrom: blue
+colorTo: gray
+sdk: docker
+pinned: false
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+>>>>>>> 16a47b9 (initial commit)
